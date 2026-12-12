@@ -21,6 +21,17 @@
 
 ---
 
+## 下载dcEnv
+
+下载 `dcEnv` 压缩包。
+
+下载地址1：https://github.com/dengcao/dcEnv/releases/download/v1.0.0/dcEnv-v1.0.0.7z
+
+下载地址2：https://pan.baidu.com/s/1a-hU5E4M54deb1dc_oBFHA?pwd=3w5t    提取码: 3w5t
+
+下载地址3：https://115cdn.com/s/swllt5a3npn?password=e088&#dcEnv-v1.0.0.7z   访问码：e088
+
+
 ## 这是什么
 
 **dcEnv** 是一个免安装的 Windows 全栈运行环境。解压到任意目录，双击 `面板.vbs`，
@@ -471,17 +482,7 @@ dcenv.bat /stop      停止面板
 
 ### 1. 下载和解压
 
-下载 `dcEnv` 压缩包。
-
-下载地址1：https://github.com/dengcao/dcEnv/releases/download/v1.0.0/dcEnv-v1.0.0.7z
-
-下载地址2：https://pan.baidu.com/s/1a-hU5E4M54deb1dc_oBFHA?pwd=3w5t    提取码: 3w5t
-
-下载地址3：https://115cdn.com/s/swllt5a3npn?password=e088&#dcEnv-v1.0.0.7z   访问码：e088
-
-
-
-把压缩包解压到**任意目录**，路径可以含空格和中文，例如：
+下载 `dcEnv` 压缩包。把压缩包解压到**任意目录**，路径可以含空格和中文，例如：
 
 ```
 D:\dcEnv

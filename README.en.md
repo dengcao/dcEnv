@@ -22,6 +22,15 @@ intranets, air-gapped machines, and isolated environments.
 
 ---
 
+## Download dcEnv
+
+Download URL1：https://github.com/dengcao/dcEnv/releases/download/v1.0.0/dcEnv-v1.0.0.7z
+
+Download URL2：https://pan.baidu.com/s/1a-hU5E4M54deb1dc_oBFHA?pwd=3w5t    Pickup code: 3w5t
+
+Download URL3：https://115cdn.com/s/swllt5a3npn?password=e088&#dcEnv-v1.0.0.7z   Pickup code: e088
+
+
 ## What this is
 
 **dcEnv** is a zero-install Windows full-stack runtime. Unzip it anywhere, double-click
@@ -118,15 +127,6 @@ on a reverse map when switching back to Chinese.
 A dark and light theme are both included.
 
 ## Quick start
-
-Downloads:
-
-Download URL1：https://github.com/dengcao/dcEnv/releases/download/v1.0.0/dcEnv-v1.0.0.7z
-
-Download URL2：https://pan.baidu.com/s/1a-hU5E4M54deb1dc_oBFHA?pwd=3w5t    Pickup code: 3w5t
-
-Download URL3：https://115cdn.com/s/swllt5a3npn?password=e088&#dcEnv-v1.0.0.7z   Pickup code: e088
-
 
 1. Unzip anywhere (avoid paths with spaces if you can — some tools handle them poorly).
 2. Double-click `面板.vbs` to open the control panel.
